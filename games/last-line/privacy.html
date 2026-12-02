@@ -7,7 +7,7 @@ it's shared with, and the choices you have. Questions: <a href="mailto:{{email}}
 	<li>The game shows ads from Google AdMob: optional rewarded ads you choose to watch, and occasional full-screen ad breaks when you leave a run's results screen (from your 4th run, at most every 2nd run and 3 minutes apart). Never during a run, and no banner ads.</li>
 	<li>AdMob uses data such as your device's advertising ID. Where the law requires it, the game asks for your consent before ads load, and you can change your choice any time.</li>
 	<li>Google Play handles purchases. We never see your payment details.</li>
-	<li>The game has no analytics of its own and sends no usage statistics to us.</li>
+	<li>To find crashes and see which parts of the game work, the game sends anonymous usage statistics and crash reports through Google Firebase. They carry no name, account or advertising ID, wait for your consent where the law asks for it, and you can turn them off in <strong>Settings ▸ Share usage data</strong>.</li>
 	<li>We don't sell your personal information.</li>
 </ul>
 
@@ -47,9 +47,34 @@ that use its services</a>.</p>
 <h2>Commander Pass (subscription)</h2>
 <p>The Commander Pass is a weekly or monthly auto-renewing subscription sold through Google Play. The price and billing period are shown before you subscribe. It renews automatically until you cancel; you can cancel any time in the Google Play app (Profile ▸ Payments &amp; subscriptions ▸ Subscriptions), and it stays active until the end of the period you paid for. The game checks the subscription with Google Play to know whether its perks are active; it doesn't send anything about it to us.</p>
 
-<h2>Usage statistics</h2>
-<p>{{name}} doesn't include an analytics SDK of our own and doesn't send usage statistics or crash reports to us. If a
-future version adds any, we'll update this policy before that version ships.</p>
+<h2 id="usage-data">Usage statistics and crash reports (Google Firebase)</h2>
+<p>To fix crashes and to learn which parts of the game players enjoy and where they get stuck, the Android game uses
+two Firebase services from Google: <strong>Firebase Crashlytics</strong> (crash reports) and <strong>Google Analytics
+for Firebase</strong> (usage statistics). There is no account and we never learn who you are: reports are linked
+only to random installation IDs that Firebase creates for the game.</p>
+<ul>
+	<li><strong>Crash reports</strong> contain what went wrong (the crash, freeze or error and the program code that
+	was running), a short log of what the game was doing just before (for example which screen was open, the hero,
+	weapon, district and distance of the current run, and the graphics quality), and device information (model,
+	Android version, memory, graphics chip, game version and language).</li>
+	<li><strong>Usage statistics</strong> are game events such as starting and finishing the tutorial, starting and
+	ending a run (distance reached, what ended it, hero and weapons used, gates passed), boss fights, unlocks and
+	upgrades, screens and offers viewed, ads watched, daily rewards and chests claimed, and purchases made (the item,
+	not your payment details), plus the device information above, session counts and lengths, and the approximate
+	location (country or region) that Google derives from your IP address.</li>
+</ul>
+<p>Reports never contain your name, e-mail address, contacts, photos or precise location. The game turns off Google
+Analytics' use of your <strong>advertising ID</strong> and Android ID, sets no user ID, and tells Analytics never to
+use the data for ads (no ad storage, ad user data or ad personalization signals). We don't link Analytics to any
+advertising product.</p>
+<p><strong>Consent and opt-out:</strong> in the EEA, the UK and Switzerland, usage statistics are only sent if you
+agreed to storage and measurement in the consent message the game shows (you can change that any time in
+<strong>Settings ▸ Privacy options</strong>). Everywhere, <strong>Settings ▸ Share usage data</strong> turns off both
+usage statistics and crash reports: the game then stops sending them, deletes crash reports not yet sent, and resets
+its analytics ID. Test and development builds send nothing.</p>
+<p>Google processes this data on our behalf under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase
+data processing terms</a> and its <a href="https://policies.google.com/privacy">privacy policy</a>; see also
+<a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Permissions</h2>
 <p>The game asks Android for internet and network-state access (for ads and purchases), the advertising ID (for ads,
@@ -60,15 +85,16 @@ notifications.</p>
 
 <h2>Who we share it with</h2>
 <ul>
-	<li><strong>Google</strong> serves ads (AdMob) and processes purchases (Google Play), as described above.</li>
+	<li><strong>Google</strong> serves ads (AdMob), processes purchases (Google Play), and processes crash reports and usage statistics for us (Firebase), as described above.</li>
 	<li><strong>Authorities</strong>, only when the law requires it.</li>
 </ul>
 <p>We don't sell your personal information for money. In some places the law counts advertising that uses data like
 your advertising ID as "selling" or "sharing"; the ad choices above let you opt out of it.</p>
 
 <h2>How long it's kept</h2>
-<p>Your save stays on your device until you uninstall the game or clear its storage. Google keeps ads and purchase data
-according to its own policies. If you email us, we keep the conversation only as long as we need to help you.</p>
+<p>Your save stays on your device until you uninstall the game or clear its storage. Crash reports are kept for 90
+days and usage statistics for 2 months, then deleted by Firebase. Google keeps ads and purchase data according to its
+own policies. If you email us, we keep the conversation only as long as we need to help you.</p>
 
 <h2>Children</h2>
 <p>{{name}} is meant for players aged 13 and over and isn't directed at children under 13. We don't knowingly collect
@@ -78,12 +104,14 @@ their information, contact us and we'll help remove it.</p>
 <h2>Your rights</h2>
 <p>Depending on where you live, you may have the right to access, correct, delete or export your personal information,
 or to object to or restrict how it's used. Because the game keeps your progress on your device and sends nothing to us,
-we usually hold nothing about you. For ads data, use the choices above or contact Google. You can always email
+we usually hold nothing about you. Crash reports and usage statistics are tied only to random installation IDs that
+we can't link to you; turning off <strong>Settings ▸ Share usage data</strong> stops them and resets the analytics ID.
+For ads data, use the choices above or contact Google. You can always email
 <a href="mailto:{{email}}">{{email}}</a>; we'll answer within 30 days. You can also complain to your local data
 protection authority.</p>
 
 <h2>Keeping it safe</h2>
-<p>The game talks to Google's services over encrypted connections. Purchases are delivered only once Google Play confirms them.</p>
+<p>The game talks to Google's services (including Firebase) over encrypted connections. Purchases are delivered only once Google Play confirms them.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, we'll update the date at the top, and tell you in the game about significant changes.</p>
