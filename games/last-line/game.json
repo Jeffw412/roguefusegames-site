@@ -45,6 +45,53 @@
 			"heroes"
 		]
 	],
+	"shots": {
+		"orientation": "portrait",
+		"width": 360,
+		"height": 640,
+		"items": [
+			{
+				"full": "img/shots/01.webp",
+				"thumb": "img/shots/01_s.webp",
+				"caption": "Hold the line against the horde"
+			},
+			{
+				"full": "img/shots/02.webp",
+				"thumb": "img/shots/02_s.webp",
+				"caption": "Shoot a gate to raise it, then march through"
+			},
+			{
+				"full": "img/shots/03.webp",
+				"thumb": "img/shots/03_s.webp",
+				"caption": "Grow a squad of 160 and arm them all"
+			},
+			{
+				"full": "img/shots/04.webp",
+				"thumb": "img/shots/04_s.webp",
+				"caption": "Steer under the boss's glowing weak spot"
+			},
+			{
+				"full": "img/shots/05.webp",
+				"thumb": "img/shots/05_s.webp",
+				"caption": "Valkyrie's Starfall over the Neon Strip"
+			},
+			{
+				"full": "img/shots/06.webp",
+				"thumb": "img/shots/06_s.webp",
+				"caption": "Call in attack drones on the horde"
+			},
+			{
+				"full": "img/shots/07.webp",
+				"thumb": "img/shots/07_s.webp",
+				"caption": "Every hero brings a unique skill"
+			},
+			{
+				"full": "img/shots/08.webp",
+				"thumb": "img/shots/08_s.webp",
+				"caption": "Upgrades, events, missions and the Siege Pass"
+			}
+		]
+	},
 	"features": [
 		{
 			"title": "Steer the squad",
