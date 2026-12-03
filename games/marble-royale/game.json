@@ -4,8 +4,8 @@
 	"store_title": "Marble Royale",
 	"tagline": "Build traps. Race rivals. Last marble wins.",
 	"kicker": "Async marble battle royale for Android",
-	"status": "In testing",
-	"status_kind": "beta",
+	"status": "Out now",
+	"status_kind": "live",
 	"genre": "Arcade / async marble battle royale",
 	"platforms": ["Android"],
 	"package": "com.roguefusegames.marbleroyale",
@@ -50,7 +50,7 @@
 		]
 	},
 	"stores": {
-		"google_play": { "live": false, "url": "https://play.google.com/store/apps/details?id=com.roguefusegames.marbleroyale" }
+		"google_play": { "live": true, "url": "https://play.google.com/store/apps/details?id=com.roguefusegames.marbleroyale" }
 	},
 	"privacy": { "file": "privacy.html", "effective": "November 13, 2026" },
 	"terms": { "file": "terms.html", "effective": "November 11, 2026" },
