@@ -8,6 +8,7 @@ who it's shared with, and the choices you have. Questions: <a href="mailto:{{ema
 	<li>The free version shows ads from Google AdMob: optional rewarded ads you choose to watch, and occasional full-screen ad breaks between finished runs. Never during a race, and no banner ads. Remove Ads turns them off.</li>
 	<li>AdMob uses data such as your device's advertising ID. Where the law requires it, the game asks for your consent before ads load, and you can change your choice any time.</li>
 	<li>Purchases go through Google Play. We never see your payment details. The game has no analytics SDK.</li>
+	<li>If you allow notifications, the game reminds you about your daily gift and the season's end, and tells you about friend requests, challenges and live race invites. Turn them off any time in <strong>Settings ▸ Notifications</strong>.</li>
 	<li>You can delete your online account and everything linked to it from the game's Settings at any time.</li>
 	<li>We don't sell your personal information.</li>
 </ul>
@@ -32,10 +33,26 @@ run online play, the server stores:</p>
 </ul>
 <p>The game doesn't ask for your real name, e-mail address, phone number, contacts or location.</p>
 
+<h2 id="notifications">Notifications</h2>
+<p>On Android 13 and newer, the game asks for permission before it shows any notification. It asks after your first
+few races, and only shows Android's own permission dialog if you say yes. You can turn notifications off at any time in
+<strong>Settings ▸ Notifications</strong> in the game, or in your phone's settings for the app.</p>
+<ul>
+	<li><strong>Reminders</strong> are set by the game on your phone when you leave it: your daily gift, the last day
+	of a season, and a nudge after a few days away. They're created and shown on your device; nothing about them is sent
+	to us. Opening the game cancels them, and none are shown between 9:30 pm and 9 am your time.</li>
+	<li><strong>Push notifications</strong> come from our server when something happens while the game is closed: a
+	friend request, a challenge, a live race invite or its result. To deliver them, the game gets a <strong>push
+	token</strong> for this installation from <strong>Firebase Cloud Messaging</strong>, a Google service, and sends it
+	to our server, which keeps it with your online account (for your 5 most recent devices). The message goes from our
+	server through Google to your phone. The token isn't your advertising ID, and we don't use it for anything else.
+	Tokens that stop working are removed, and deleting your online account deletes them.</li>
+</ul>
+
 <h2 id="delete">Deleting your account and data</h2>
 <p>Open <strong>Settings ▸ Delete online account</strong> in the game and confirm. This deletes your online account and
 everything linked to it on our server straight away: racer name, friend code, friends, challenges, recorded runs, match
-records, ranked history, ghost reports and trophies stored online. It can't be undone. Progress saved on your phone
+records, ranked history, ghost reports, trophies stored online and push tokens. It can't be undone. Progress saved on your phone
 stays there until you uninstall the game or clear its storage.</p>
 <p>If you can't open the game, email <a href="mailto:{{email}}">{{email}}</a> with your racer name and friend code (shown
 in the game's Friends screen) and we'll delete the account for you within 30 days. Server backups that still contain
@@ -75,7 +92,9 @@ We never see your name, card or payment details; Google handles the payment unde
 
 <h2>Permissions</h2>
 <p>The game asks Android for internet and network-state access (for online play, ads and purchases), the advertising
-ID permission (for AdMob, as above), Google Play's billing permission, and vibration (for haptic feedback).
+ID permission (for AdMob, as above), Google Play's billing permission, vibration (for haptic feedback), permission to
+show notifications (asked first, as above), and permission to run after the phone restarts, so reminders that were
+already set survive a restart.
 It reads your phone's motion sensors on the device to steer the marble when you tilt the phone; that sensor data isn't
 stored or sent anywhere. The game doesn't use your camera, microphone, contacts or location.</p>
 
@@ -83,7 +102,7 @@ stored or sent anywhere. The game doesn't use your camera, microphone, contacts 
 <ul>
 	<li><strong>Other players</strong> see your racer name, your recorded runs, your league and trophies, and what you share with friends.</li>
 	<li><strong>Our hosting provider</strong> runs the server that stores the online account data above, on our behalf.</li>
-	<li><strong>Google</strong> serves ads (AdMob) and processes purchases (Google Play), as described above, and, if Android backup is on, stores your backup.</li>
+	<li><strong>Google</strong> serves ads (AdMob), processes purchases (Google Play) and delivers push notifications (Firebase Cloud Messaging), as described above, and, if Android backup is on, stores your backup.</li>
 	<li><strong>Authorities</strong>, only when the law requires it.</li>
 </ul>
 <p>We don't sell your personal information for money, and your online account data isn't used for advertising. In
@@ -91,7 +110,8 @@ some places the law counts advertising that uses data like your advertising ID a
 choices above let you opt out of it.</p>
 
 <h2>How long it's kept</h2>
-<p>Your online account data is kept while your account exists, except recorded runs (your latest 5, at most 14 days).
+<p>Your online account data is kept while your account exists, except recorded runs (your latest 5, at most 14 days)
+and push tokens (your latest 5 devices).
 If an account isn't used for 24 months we may delete it. Deleting your account removes the data straight away (backups
 within 30 days). Your on-device save stays until you uninstall the game or clear its storage. If you email us, we keep
 the conversation only as long as we need to help you.</p>
